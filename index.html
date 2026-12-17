@@ -3470,7 +3470,7 @@ function prepareFinale(){
 
 function prepareReaderComments(){
  const section=document.querySelector('#reader-comments');
- if(section.dataset.externalComments)return;
+ if(section.hasAttribute('data-external-comments'))return;
  const form=section.querySelector('form');
  const input=form.querySelector('textarea');
  const submit=form.querySelector('button');
